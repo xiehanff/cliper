@@ -138,21 +138,20 @@ class _ItemCardWidgetState extends State<ItemCardWidget> {
                   fontSize: 10,
                 ),
               ),
-              if (_hover)
-                GestureDetector(
-                  onTap: _deleteItem,
-                  behavior: HitTestBehavior.opaque,
-                  child: Container(
-                    width: 24,
-                    height: 24,
-                    alignment: Alignment.center,
-                    child: Icon(
-                      Icons.close,
-                      size: 14,
-                      color: theme.secondaryText,
-                    ),
+              GestureDetector(
+                onTap: _deleteItem,
+                behavior: HitTestBehavior.opaque,
+                child: Container(
+                  width: 24,
+                  height: 24,
+                  alignment: Alignment.center,
+                  child: Icon(
+                    Icons.close,
+                    size: 14,
+                    color: theme.secondaryText,
                   ),
                 ),
+              ),
             ],
           ),
         ),
